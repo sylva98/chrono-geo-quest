@@ -9,6 +9,15 @@
     "accent": "#ffd76a"
   },
   {
+    "id": "sci",
+    "stage": "xc",
+    "name": "科学",
+    "short": "科",
+    "desc": "空气 · 呼吸与消化 · 声音",
+    "chapter": "教科版四年级上册 第 1—3 单元",
+    "accent": "#5fe3c0"
+  },
+  {
     "id": "geo",
     "stage": "cz",
     "name": "地理",

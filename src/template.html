@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>时空纪元 · 知识闯关</title>
-<meta name="description" content="时空纪元 · 知识闯关：语文（小学+初中）、地理、历史、生物、诗歌、道法七科题库，沿二十一个宇宙纪元向上闯关。">
+<meta name="description" content="时空纪元 · 知识闯关：语文（小学+初中）、科学（小学）、地理、历史、生物、诗歌、道法八科题库，沿二十一个宇宙纪元向上闯关。">
 <style>
 :root{
   --accent:#4fd1ff;
@@ -1085,7 +1085,7 @@ html[data-cycle="1"] .sm-top span:first-child{color:#9fe9ff}
 <div class="sheet" id="help">
   <div class="sheet-inner">
     <h3>玩法说明</h3>
-    <p id="helpBody">开局先选择学段：<b>小学</b>、<b>初中</b>（中考），后续开放<b>高中</b>；再选科目：<b>语文</b>（小学、初中各一套题库）、<b>地理</b>、<b>历史</b>、<b>生物</b>、<b>诗歌</b>、<b>道法</b>，或 <b>混合</b>（本学段多科混抽）。各学段、各科目的进度独立记录。<br><br>
+    <p id="helpBody">开局先选择学段：<b>小学</b>、<b>初中</b>（中考），后续开放<b>高中</b>；再选科目：<b>语文</b>（小学、初中各一套题库）、<b>科学</b>（小学）、<b>地理</b>、<b>历史</b>、<b>生物</b>、<b>诗歌</b>、<b>道法</b>，或 <b>混合</b>（本学段多科混抽）。各学段、各科目的进度独立记录。<br><br>
     题目来自各科知识清单，每次进入关卡随机抽题，选项顺序也随机。<br><br>
     常规关卡每题限时 60 秒，超时算错；答对后自动进入下一题。<br><br>
     答错时若持有<b>冷冻核心</b>，可选择「使用冷冻核心 · 时间回溯」：抹去这次失误、换一道同难度新题重答（核心 -1）；选择放弃则坠落一个时代。每通过一关获得一枚核心，最多 3 枚。<br><br>
@@ -1112,7 +1112,7 @@ let QUESTIONS = null;   /* 题库外置在 questions.js，启动时动态注入 
 const SUBJECTS = __SUBJECTS__;
 /* 学段：xc=小学(初考) / cz=中考 / gz=高考，科目 id 已并入学段（geo-cz），存档天然隔离 */
 const STAGES = [
-  {id:'xc', name:'小学', sub:'初考 · 生字词 · 古诗 · 日积月累', accent:'#ffd76a'},
+  {id:'xc', name:'小学', sub:'初考 · 语文 · 科学 · 趣味情境', accent:'#ffd76a'},
   {id:'cz', name:'初中', sub:'中考 · 系统复习 · 材料情境题', accent:'#4fd1ff'},
   {id:'gz', name:'高中', sub:'高考 · 长材料 · 综合提升', accent:'#c8a2ff'}
 ];
