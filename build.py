@@ -1,6 +1,13 @@
 import base64, json, pathlib, re, sys, random, hashlib
 
 root = pathlib.Path(__file__).parent
+
+# 发布前守门：全库「题干—答案—解析—口诀」一致性校验，发现严重错乱直接中止构建
+import subprocess
+_gate = root / "materials/audit/consistency.py"
+if _gate.exists():
+    subprocess.run([sys.executable, str(_gate), "--strict"], check=True)
+
 tpl = (root / "src/template.html").read_text(encoding="utf-8")
 meta = json.loads((root / "src/subjects.json").read_text(encoding="utf-8"))
 # 科目 id 并入学段（subjects.json 里写基础 id + stage，构建后统一为 yw-xc / geo-cz 等）
