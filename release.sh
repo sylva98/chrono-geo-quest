@@ -44,9 +44,9 @@ if [ -f "$TOKEN_FILE" ]; then
   python3 push_main.py "$MSG"
 else
   echo "== 3/4 无 API token，走 git 推送 gh-pages（网站生效）=="
-  git push -f origin gh-pages
+  git -c http.version=HTTP/1.1 -c http.postBuffer=524288000 push -f origin gh-pages
   echo "== 4/4 推送源码到 main（备份）=="
-  git push origin main
+  git -c http.version=HTTP/1.1 -c http.postBuffer=524288000 push origin main
 fi
 
 echo "== 完成：网站已更新（约 1 分钟生效），源码已备份到 main =="

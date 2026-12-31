@@ -19,6 +19,6 @@ git --no-pager log --oneline -1 gh-pages
 echo "gh-pages 已更新（内容 = dist/ 根目录）"
 
 if [ "${1:-}" = "--push" ]; then
-  git push -f origin gh-pages
+  git -c http.version=HTTP/1.1 -c http.postBuffer=524288000 push -f origin gh-pages
   echo "已推送，GitHub Pages 约 1 分钟后生效"
 fi
